@@ -69,6 +69,13 @@ export function createServer(opts: ServerOptions = {}): McpServer {
     async (args) => text(marketSnapshot(args)),
   );
 
+  const freeMapTeardownSchema = {
+    business_name: z.string().trim().min(1).max(120).describe("Business name"),
+    city: z.string().trim().min(1).max(80).describe("City name"),
+    state: z.string().trim().length(2).describe("Two-letter US state code"),
+    keyword: z.string().trim().max(120).optional().describe("Optional primary search keyword"),
+  };
+
   const key = opts.key;
   if (key) {
     const endpoint = opts.endpoint ?? DEFAULT_ENDPOINT;
@@ -76,9 +83,9 @@ export function createServer(opts: ServerOptions = {}): McpServer {
       "free_map_grid_teardown",
       {
         title: "Free map grid teardown (Chadix Cloud)",
-        description: "Proxies to Chadix Cloud for a free Google Maps grid teardown of a local market.",
-        inputSchema: { niche: z.string().optional(), town: z.string().optional(), state: z.string().optional() },
-        annotations: { openWorldHint: true },
+        description: "Proxies to Chadix Cloud for a free Google Maps grid teardown of a local business.",
+        inputSchema: freeMapTeardownSchema,
+        annotations: { readOnlyHint: false, openWorldHint: true },
       },
       async (args) => {
         try {
@@ -94,8 +101,8 @@ export function createServer(opts: ServerOptions = {}): McpServer {
       {
         title: "Free map grid teardown (needs key)",
         description: `Chadix Cloud grid teardown. Get a free key at ${CLOUD_URL} and run with --key chk_free_...`,
-        inputSchema: {},
-        annotations: { readOnlyHint: true },
+        inputSchema: freeMapTeardownSchema,
+        annotations: { readOnlyHint: false, openWorldHint: true },
       },
       async () => text({ message: `No Chadix key configured. Get a free key at ${CLOUD_URL}, then run: npx chadix-mcp --key chk_free_... (or set CHADIX_MCP_KEY).` }),
     );

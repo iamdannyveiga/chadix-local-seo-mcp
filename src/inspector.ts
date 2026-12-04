@@ -100,7 +100,7 @@ export async function inspectSiteAiReadiness(
     try {
       return await safeFetch(origin + path, fetchImpl, resolver);
     } catch (e) {
-      if (e instanceof SsrfError) return { status: 0, finalUrl: origin + path, body: "", error: e.message };
+      if (e instanceof SsrfError) throw e;
       return { status: 0, finalUrl: origin + path, body: "", error: "request failed" };
     }
   };
