@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.iamdannyveiga/chadix-local-seo-mcp",
+  "description": "Local SEO & AI visibility MCP server by Chadix: 2027 Google Maps + AI search SOP, market snapshot, SSRF-safe AI readiness inspector, and Chadix Cloud 61-pin bridge.",
+  "repository": { "url": "https://github.com/iamdannyveiga/chadix-local-seo-mcp", "source": "github" },
+  "version": "0.1.0",
+  "websiteUrl": "https://chadix.ai",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "chadix-mcp",
+      "version": "0.1.0",
+      "transport": { "type": "stdio" },
+      "environmentVariables": [
+        { "name": "CHADIX_MCP_KEY", "description": "Optional free Chadix Cloud key (chk_free_...) from https://mcp.chadix.ai", "isRequired": false, "isSecret": true }
+      ]
+    }
+  ],
+  "remotes": [
+    { "type": "streamable-http", "url": "https://mcp.chadix.ai/mcp" }
+  ]
+}

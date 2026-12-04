@@ -1,0 +1,12 @@
+{
+  "name": "chadix-local-seo",
+  "version": "0.1.0",
+  "description": "Local SEO & AI visibility MCP server by Chadix.",
+  "author": { "name": "Chadix", "url": "https://chadix.ai" },
+  "homepage": "https://chadix.ai",
+  "repository": "https://github.com/iamdannyveiga/chadix-local-seo-mcp",
+  "license": "MIT",
+  "mcpServers": {
+    "chadix-local-seo": { "command": "npx", "args": ["-y", "chadix-mcp"] }
+  }
+}

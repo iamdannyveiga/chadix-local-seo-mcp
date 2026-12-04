@@ -1,0 +1,37 @@
+{
+  "name": "chadix-mcp",
+  "version": "0.1.0",
+  "description": "Local SEO & AI visibility MCP server and CLI by Chadix: 2027 Google Maps + AI search SOP, 28,538-listing market snapshot, SSRF-safe AI readiness site inspector, and Chadix Cloud 61-pin bridge.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "chadix-mcp": "./dist/cli.js"
+  },
+  "main": "./dist/index.js",
+  "files": [
+    "dist",
+    "data",
+    "LICENSE",
+    "README.md",
+    "SKILL.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/iamdannyveiga/chadix-local-seo-mcp.git"
+  },
+  "homepage": "https://chadix.ai",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/cli.js",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}

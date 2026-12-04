@@ -1,0 +1,1499 @@
+{
+  "generated": "2026-11-24",
+  "source": "Chadix public Google Maps scan panel (28,538 public listings across 263 US towns; 19 non-medical local service markets bundled).",
+  "listings": 28538,
+  "markets": [
+    {
+      "niche": "AI agency",
+      "town": "Boca Raton",
+      "state": "FL",
+      "grid_points": 122,
+      "distinct_businesses": 38,
+      "distinct_top3_businesses": 9,
+      "top3_spots_held_by_top3_businesses_pct": 75.1,
+      "top_holders": [
+        {
+          "name": "Ai Agency San Antonio",
+          "category": "Marketing agency",
+          "rating": 5.0,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 33.3,
+          "grid_points_in_top3": 122
+        },
+        {
+          "name": "Sunfield Digital Marketing",
+          "category": "Marketing agency",
+          "rating": 5.0,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 27.9,
+          "grid_points_in_top3": 102
+        },
+        {
+          "name": "Growth Digital HUB | Contractor & Home Service Marketing Agency",
+          "category": "Marketing agency",
+          "rating": 5.0,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 13.9,
+          "grid_points_in_top3": 51
+        },
+        {
+          "name": "Crowd Marketing",
+          "category": "Marketing agency",
+          "rating": 5.0,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 11.7,
+          "grid_points_in_top3": 43
+        },
+        {
+          "name": "AIX Smart",
+          "category": "Marketing consultant",
+          "rating": 5.0,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 4.1,
+          "grid_points_in_top3": 15
+        }
+      ],
+      "category_share_top3": [
+        {
+          "category": "Marketing agency",
+          "share_pct": 92.6
+        },
+        {
+          "category": "Marketing consultant",
+          "share_pct": 4.1
+        },
+        {
+          "category": "Software company",
+          "share_pct": 3.0
+        },
+        {
+          "category": "Internet marketing service",
+          "share_pct": 0.3
+        }
+      ],
+      "median_rating_top3": 5.0,
+      "median_reviews_top3": null,
+      "review_counts_known_pct": 0.0,
+      "website_listed_top3_pct": 99.7,
+      "scanned_from": "2026-11-21",
+      "scanned_to": "2026-11-21"
+    },
+    {
+      "niche": "car dealer",
+      "town": "South St Paul",
+      "state": "MN",
+      "grid_points": 61,
+      "distinct_businesses": 33,
+      "distinct_top3_businesses": 6,
+      "top3_spots_held_by_top3_businesses_pct": 80.3,
+      "top_holders": [
+        {
+          "name": "Footh Auto Sales & Service",
+          "category": "Car dealer",
+          "rating": 4.7,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 31.7,
+          "grid_points_in_top3": 58
+        },
+        {
+          "name": "Blue Tech Motors, Inc.",
+          "category": "Used car dealer",
+          "rating": 4.3,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 31.7,
+          "grid_points_in_top3": 58
+        },
+        {
+          "name": "Carver Auto Sales",
+          "category": "Used car dealer",
+          "rating": 3.8,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 16.9,
+          "grid_points_in_top3": 31
+        },
+        {
+          "name": "1st Class Auto Sales",
+          "category": "Used car dealer",
+          "rating": 4.0,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 16.4,
+          "grid_points_in_top3": 30
+        },
+        {
+          "name": "Royal Drive Autos",
+          "category": "Used car dealer",
+          "rating": 4.8,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 1.6,
+          "grid_points_in_top3": 3
+        }
+      ],
+      "category_share_top3": [
+        {
+          "category": "Used car dealer",
+          "share_pct": 68.3
+        },
+        {
+          "category": "Car dealer",
+          "share_pct": 31.7
+        }
+      ],
+      "median_rating_top3": 4.3,
+      "median_reviews_top3": null,
+      "review_counts_known_pct": 0.0,
+      "website_listed_top3_pct": 100.0,
+      "scanned_from": "2026-11-21",
+      "scanned_to": "2026-11-21"
+    },
+    {
+      "niche": "carpet/flooring store",
+      "town": "Denver",
+      "state": "CO",
+      "grid_points": 61,
+      "distinct_businesses": 82,
+      "distinct_top3_businesses": 26,
+      "top3_spots_held_by_top3_businesses_pct": 55.7,
+      "top_holders": [
+        {
+          "name": "Floorz Carpet Outlet",
+          "category": "Flooring store",
+          "rating": 5.0,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 21.3,
+          "grid_points_in_top3": 39
+        },
+        {
+          "name": "Laboria's Carpets",
+          "category": "Carpet store",
+          "rating": 4.1,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 19.1,
+          "grid_points_in_top3": 35
+        },
+        {
+          "name": "Carpet Depot",
+          "category": "Carpet store",
+          "rating": 3.6,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 15.3,
+          "grid_points_in_top3": 28
+        },
+        {
+          "name": "Denver Carpet & Flooring",
+          "category": "Flooring store",
+          "rating": 4.9,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 5.5,
+          "grid_points_in_top3": 10
+        },
+        {
+          "name": "Sloane's Carpet Secret - Denver East",
+          "category": "Carpet store",
+          "rating": 4.8,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 4.9,
+          "grid_points_in_top3": 9
+        }
+      ],
+      "category_share_top3": [
+        {
+          "category": "Carpet store",
+          "share_pct": 48.1
+        },
+        {
+          "category": "Flooring store",
+          "share_pct": 44.3
+        },
+        {
+          "category": "Rug store",
+          "share_pct": 3.8
+        },
+        {
+          "category": "Home goods store",
+          "share_pct": 1.6
+        },
+        {
+          "category": "Oriental rug store",
+          "share_pct": 1.1
+        }
+      ],
+      "median_rating_top3": 4.8,
+      "median_reviews_top3": null,
+      "review_counts_known_pct": 0.0,
+      "website_listed_top3_pct": 96.2,
+      "scanned_from": "2026-11-21",
+      "scanned_to": "2026-11-21"
+    },
+    {
+      "niche": "cleaning",
+      "town": "Elkhart",
+      "state": "IN",
+      "grid_points": 79,
+      "distinct_businesses": 124,
+      "distinct_top3_businesses": 32,
+      "top3_spots_held_by_top3_businesses_pct": 63.8,
+      "top_holders": [
+        {
+          "name": "Commercial Cleaning Services - CTR",
+          "category": "Cleaning service",
+          "rating": 4.8,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 46.9,
+          "grid_points_in_top3": 61
+        },
+        {
+          "name": "Commercial Cleaning",
+          "category": "Cleaners",
+          "rating": 5.0,
+          "reviews": null,
+          "website": false,
+          "top3_share_pct": 12.3,
+          "grid_points_in_top3": 16
+        },
+        {
+          "name": "Victory Clean LLC",
+          "category": "Cleaning service",
+          "rating": 5.0,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 4.6,
+          "grid_points_in_top3": 6
+        },
+        {
+          "name": "A Plus Executive Cleaning Services, Inc.",
+          "category": "Janitorial service",
+          "rating": 4.3,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 3.1,
+          "grid_points_in_top3": 4
+        },
+        {
+          "name": "Triple Shine Cleaning Services",
+          "category": "Cleaners",
+          "rating": 5.0,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 3.1,
+          "grid_points_in_top3": 4
+        }
+      ],
+      "category_share_top3": [
+        {
+          "category": "Cleaning service",
+          "share_pct": 55.4
+        },
+        {
+          "category": "Cleaners",
+          "share_pct": 17.7
+        },
+        {
+          "category": "Janitorial service",
+          "share_pct": 9.2
+        },
+        {
+          "category": "House cleaning service",
+          "share_pct": 6.2
+        },
+        {
+          "category": "Carpet cleaning service",
+          "share_pct": 4.6
+        }
+      ],
+      "median_rating_top3": 4.8,
+      "median_reviews_top3": null,
+      "review_counts_known_pct": 0.0,
+      "website_listed_top3_pct": 78.5,
+      "scanned_from": "2026-11-22",
+      "scanned_to": "2026-11-23"
+    },
+    {
+      "niche": "cleaning",
+      "town": "Mentor",
+      "state": "OH",
+      "grid_points": 70,
+      "distinct_businesses": 91,
+      "distinct_top3_businesses": 24,
+      "top3_spots_held_by_top3_businesses_pct": 55.7,
+      "top_holders": [
+        {
+          "name": "The Cleaning Authority - Mentor",
+          "category": "House cleaning service",
+          "rating": 4.9,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 29.0,
+          "grid_points_in_top3": 61
+        },
+        {
+          "name": "Green and Clean Home Services",
+          "category": "Chimney services",
+          "rating": 4.9,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 17.1,
+          "grid_points_in_top3": 36
+        },
+        {
+          "name": "Kelley Cleaning",
+          "category": "Janitorial service",
+          "rating": 4.2,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 9.5,
+          "grid_points_in_top3": 20
+        },
+        {
+          "name": "Pristine Cleaning Solutions OH",
+          "category": "House cleaning service",
+          "rating": 4.4,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 6.7,
+          "grid_points_in_top3": 14
+        },
+        {
+          "name": "HT Cleaning",
+          "category": "House cleaning service",
+          "rating": 4.8,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 6.2,
+          "grid_points_in_top3": 13
+        }
+      ],
+      "category_share_top3": [
+        {
+          "category": "House cleaning service",
+          "share_pct": 72.9
+        },
+        {
+          "category": "Chimney services",
+          "share_pct": 17.1
+        },
+        {
+          "category": "Janitorial service",
+          "share_pct": 9.5
+        },
+        {
+          "category": "Cleaners",
+          "share_pct": 0.5
+        }
+      ],
+      "median_rating_top3": 4.9,
+      "median_reviews_top3": null,
+      "review_counts_known_pct": 0.0,
+      "website_listed_top3_pct": 98.1,
+      "scanned_from": "2026-11-21",
+      "scanned_to": "2026-11-21"
+    },
+    {
+      "niche": "cleaning",
+      "town": "Waterloo",
+      "state": "IA",
+      "grid_points": 65,
+      "distinct_businesses": 37,
+      "distinct_top3_businesses": 13,
+      "top3_spots_held_by_top3_businesses_pct": 66.7,
+      "top_holders": [
+        {
+          "name": "MaidPro",
+          "category": "House cleaning service",
+          "rating": 4.6,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 30.8,
+          "grid_points_in_top3": 60
+        },
+        {
+          "name": "Harris Cleaning Service Inc",
+          "category": "Air duct cleaning service",
+          "rating": 4.9,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 28.2,
+          "grid_points_in_top3": 55
+        },
+        {
+          "name": "Actually Clean",
+          "category": "Cleaning service",
+          "rating": 3.5,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 7.7,
+          "grid_points_in_top3": 15
+        },
+        {
+          "name": "Stanley Steemer",
+          "category": "Carpet cleaning service",
+          "rating": 4.8,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 7.2,
+          "grid_points_in_top3": 14
+        },
+        {
+          "name": "Nestly Cleaning",
+          "category": "House cleaning service",
+          "rating": 5.0,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 6.2,
+          "grid_points_in_top3": 12
+        }
+      ],
+      "category_share_top3": [
+        {
+          "category": "House cleaning service",
+          "share_pct": 37.4
+        },
+        {
+          "category": "Air duct cleaning service",
+          "share_pct": 28.2
+        },
+        {
+          "category": "Cleaning service",
+          "share_pct": 14.4
+        },
+        {
+          "category": "Carpet cleaning service",
+          "share_pct": 10.8
+        },
+        {
+          "category": "Dry cleaner",
+          "share_pct": 4.6
+        }
+      ],
+      "median_rating_top3": 4.8,
+      "median_reviews_top3": null,
+      "review_counts_known_pct": 0.0,
+      "website_listed_top3_pct": 97.4,
+      "scanned_from": "2026-11-22",
+      "scanned_to": "2026-11-22"
+    },
+    {
+      "niche": "concrete contractor",
+      "town": "Sioux Falls",
+      "state": "SD",
+      "grid_points": 65,
+      "distinct_businesses": 93,
+      "distinct_top3_businesses": 42,
+      "top3_spots_held_by_top3_businesses_pct": 30.8,
+      "top_holders": [
+        {
+          "name": "Concrete Experts",
+          "category": "Concrete contractor",
+          "rating": 4.8,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 11.8,
+          "grid_points_in_top3": 23
+        },
+        {
+          "name": "Sioux Falls Concrete Contractor",
+          "category": "Concrete contractor",
+          "rating": 5.0,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 9.7,
+          "grid_points_in_top3": 19
+        },
+        {
+          "name": "Supreme Concrete LLC",
+          "category": "Concrete contractor",
+          "rating": 5.0,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 9.2,
+          "grid_points_in_top3": 18
+        },
+        {
+          "name": "Jireh Concrete & Construction",
+          "category": "Concrete contractor",
+          "rating": 3.0,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 6.7,
+          "grid_points_in_top3": 13
+        },
+        {
+          "name": "Advanced Concrete Construction LLC",
+          "category": "Concrete contractor",
+          "rating": 4.6,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 5.1,
+          "grid_points_in_top3": 10
+        }
+      ],
+      "category_share_top3": [
+        {
+          "category": "Concrete contractor",
+          "share_pct": 93.3
+        },
+        {
+          "category": "Construction company",
+          "share_pct": 4.6
+        },
+        {
+          "category": "General contractor",
+          "share_pct": 1.0
+        },
+        {
+          "category": "Ready mix concrete supplier",
+          "share_pct": 0.5
+        },
+        {
+          "category": "Flooring contractor",
+          "share_pct": 0.5
+        }
+      ],
+      "median_rating_top3": 4.8,
+      "median_reviews_top3": null,
+      "review_counts_known_pct": 0.0,
+      "website_listed_top3_pct": 87.7,
+      "scanned_from": "2026-11-22",
+      "scanned_to": "2026-11-22"
+    },
+    {
+      "niche": "dog trainer",
+      "town": "Denton",
+      "state": "TX",
+      "grid_points": 61,
+      "distinct_businesses": 27,
+      "distinct_top3_businesses": 7,
+      "top3_spots_held_by_top3_businesses_pct": 78.7,
+      "top_holders": [
+        {
+          "name": "Quinntastic Dog Training",
+          "category": "Dog trainer",
+          "rating": 5.0,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 33.3,
+          "grid_points_in_top3": 61
+        },
+        {
+          "name": "PetSmart Dog Training",
+          "category": "Dog trainer",
+          "rating": 5.0,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 29.0,
+          "grid_points_in_top3": 53
+        },
+        {
+          "name": "The Collar Club Academy | Professional Dog Trainers",
+          "category": "Dog trainer",
+          "rating": 4.8,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 16.4,
+          "grid_points_in_top3": 30
+        },
+        {
+          "name": "Scott's K9 - Protection Dogs",
+          "category": "Dog trainer",
+          "rating": 4.9,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 10.4,
+          "grid_points_in_top3": 19
+        },
+        {
+          "name": "JRK9 Dog Training",
+          "category": "Dog trainer",
+          "rating": 4.9,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 6.6,
+          "grid_points_in_top3": 12
+        }
+      ],
+      "category_share_top3": [
+        {
+          "category": "Dog trainer",
+          "share_pct": 100.0
+        }
+      ],
+      "median_rating_top3": 5.0,
+      "median_reviews_top3": null,
+      "review_counts_known_pct": 0.0,
+      "website_listed_top3_pct": 100.0,
+      "scanned_from": "2026-11-21",
+      "scanned_to": "2026-11-21"
+    },
+    {
+      "niche": "dog trainer",
+      "town": "Colorado Springs",
+      "state": "CO",
+      "grid_points": 61,
+      "distinct_businesses": 24,
+      "distinct_top3_businesses": 6,
+      "top3_spots_held_by_top3_businesses_pct": 64.5,
+      "top_holders": [
+        {
+          "name": "Canine Kinship",
+          "category": "Dog trainer",
+          "rating": 5.0,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 30.1,
+          "grid_points_in_top3": 55
+        },
+        {
+          "name": "Oh My Dog Training",
+          "category": "Dog trainer",
+          "rating": 5.0,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 18.6,
+          "grid_points_in_top3": 34
+        },
+        {
+          "name": "Two Tails Training",
+          "category": "Dog trainer",
+          "rating": 4.9,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 15.8,
+          "grid_points_in_top3": 29
+        },
+        {
+          "name": "Tamed Canine Dog Training",
+          "category": "Dog trainer",
+          "rating": 5.0,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 15.3,
+          "grid_points_in_top3": 28
+        },
+        {
+          "name": "Humble Paws",
+          "category": "Dog trainer",
+          "rating": 5.0,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 11.5,
+          "grid_points_in_top3": 21
+        }
+      ],
+      "category_share_top3": [
+        {
+          "category": "Dog trainer",
+          "share_pct": 100.0
+        }
+      ],
+      "median_rating_top3": 5.0,
+      "median_reviews_top3": null,
+      "review_counts_known_pct": 0.0,
+      "website_listed_top3_pct": 100.0,
+      "scanned_from": "2026-11-21",
+      "scanned_to": "2026-11-21"
+    },
+    {
+      "niche": "embroidery shop",
+      "town": "Austin",
+      "state": "TX",
+      "grid_points": 65,
+      "distinct_businesses": 30,
+      "distinct_top3_businesses": 6,
+      "top3_spots_held_by_top3_businesses_pct": 80.5,
+      "top_holders": [
+        {
+          "name": "MINE",
+          "category": "Embroidery shop",
+          "rating": 4.4,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 33.3,
+          "grid_points_in_top3": 65
+        },
+        {
+          "name": "Bykowski Tailor & Garb",
+          "category": "Men's tailor",
+          "rating": 4.6,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 29.2,
+          "grid_points_in_top3": 57
+        },
+        {
+          "name": "Monogramming & etc",
+          "category": "Embroidery service",
+          "rating": 4.9,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 17.9,
+          "grid_points_in_top3": 35
+        },
+        {
+          "name": "Drip Swag Shop",
+          "category": "Embroidery shop",
+          "rating": 5.0,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 11.3,
+          "grid_points_in_top3": 22
+        },
+        {
+          "name": "Birdie Brooks",
+          "category": "Embroidery shop",
+          "rating": null,
+          "reviews": null,
+          "website": false,
+          "top3_share_pct": 7.7,
+          "grid_points_in_top3": 15
+        }
+      ],
+      "category_share_top3": [
+        {
+          "category": "Embroidery shop",
+          "share_pct": 52.3
+        },
+        {
+          "category": "Men's tailor",
+          "share_pct": 29.2
+        },
+        {
+          "category": "Embroidery service",
+          "share_pct": 17.9
+        },
+        {
+          "category": "Screen printer",
+          "share_pct": 0.5
+        }
+      ],
+      "median_rating_top3": 4.6,
+      "median_reviews_top3": null,
+      "review_counts_known_pct": 0.0,
+      "website_listed_top3_pct": 92.3,
+      "scanned_from": "2026-11-23",
+      "scanned_to": "2026-11-24"
+    },
+    {
+      "niche": "ice cream shop",
+      "town": "San Antonio",
+      "state": "TX",
+      "grid_points": 65,
+      "distinct_businesses": 49,
+      "distinct_top3_businesses": 9,
+      "top3_spots_held_by_top3_businesses_pct": 77.4,
+      "top_holders": [
+        {
+          "name": "SNAK-X",
+          "category": "Ice cream shop",
+          "rating": 4.6,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 32.8,
+          "grid_points_in_top3": 64
+        },
+        {
+          "name": "210 ICE CREAM",
+          "category": "Ice cream shop",
+          "rating": 4.2,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 25.6,
+          "grid_points_in_top3": 50
+        },
+        {
+          "name": "Cold Stone Creamery",
+          "category": "Ice cream shop",
+          "rating": 4.5,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 19.0,
+          "grid_points_in_top3": 37
+        },
+        {
+          "name": "Tropicana Ice Cream",
+          "category": "Ice cream shop",
+          "rating": 4.8,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 11.3,
+          "grid_points_in_top3": 22
+        },
+        {
+          "name": "Naturalz Ice Cream - San Antonio",
+          "category": "Ice cream shop",
+          "rating": 4.8,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 6.7,
+          "grid_points_in_top3": 13
+        }
+      ],
+      "category_share_top3": [
+        {
+          "category": "Ice cream shop",
+          "share_pct": 99.0
+        },
+        {
+          "category": "Dessert shop",
+          "share_pct": 1.0
+        }
+      ],
+      "median_rating_top3": 4.6,
+      "median_reviews_top3": null,
+      "review_counts_known_pct": 0.0,
+      "website_listed_top3_pct": 100.0,
+      "scanned_from": "2026-11-23",
+      "scanned_to": "2026-11-23"
+    },
+    {
+      "niche": "kitchen remodeler",
+      "town": "Dayton",
+      "state": "OH",
+      "grid_points": 61,
+      "distinct_businesses": 164,
+      "distinct_top3_businesses": 40,
+      "top3_spots_held_by_top3_businesses_pct": 20.2,
+      "top_holders": [
+        {
+          "name": "San Antonio Kitchen Remodeling",
+          "category": "Kitchen remodeler",
+          "rating": 5.0,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 8.2,
+          "grid_points_in_top3": 15
+        },
+        {
+          "name": "Dream Big Contracting",
+          "category": "Kitchen remodeler",
+          "rating": 5.0,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 6.0,
+          "grid_points_in_top3": 11
+        },
+        {
+          "name": "Nick Smith And Sons Construction LLC",
+          "category": "Construction company",
+          "rating": 5.0,
+          "reviews": null,
+          "website": false,
+          "top3_share_pct": 6.0,
+          "grid_points_in_top3": 11
+        },
+        {
+          "name": "Brian Bauer Construction & Remodeling",
+          "category": "Remodeler",
+          "rating": 4.7,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 5.5,
+          "grid_points_in_top3": 10
+        },
+        {
+          "name": "3 Day Kitchen & Bath - Dayton",
+          "category": "Kitchen remodeler",
+          "rating": 5.0,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 5.5,
+          "grid_points_in_top3": 10
+        }
+      ],
+      "category_share_top3": [
+        {
+          "category": "Kitchen remodeler",
+          "share_pct": 35.0
+        },
+        {
+          "category": "General contractor",
+          "share_pct": 24.6
+        },
+        {
+          "category": "Remodeler",
+          "share_pct": 15.3
+        },
+        {
+          "category": "Construction company",
+          "share_pct": 8.7
+        },
+        {
+          "category": "Bathroom remodeler",
+          "share_pct": 8.2
+        }
+      ],
+      "median_rating_top3": 4.8,
+      "median_reviews_top3": null,
+      "review_counts_known_pct": 0.0,
+      "website_listed_top3_pct": 93.4,
+      "scanned_from": "2026-11-21",
+      "scanned_to": "2026-11-21"
+    },
+    {
+      "niche": "landscaper",
+      "town": "St. Louis",
+      "state": "MO",
+      "grid_points": 65,
+      "distinct_businesses": 153,
+      "distinct_top3_businesses": 51,
+      "top3_spots_held_by_top3_businesses_pct": 16.9,
+      "top_holders": [
+        {
+          "name": "Sundown Landscape Contracting",
+          "category": "Landscaper",
+          "rating": 4.9,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 7.7,
+          "grid_points_in_top3": 15
+        },
+        {
+          "name": "West County Landscaping",
+          "category": "Lawn care service",
+          "rating": 4.1,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 4.6,
+          "grid_points_in_top3": 9
+        },
+        {
+          "name": "Jeff Baker & Sons Landscaping",
+          "category": "Landscaper",
+          "rating": 4.6,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 4.6,
+          "grid_points_in_top3": 9
+        },
+        {
+          "name": "Kyle's Landscape Service",
+          "category": "Landscaper",
+          "rating": 4.4,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 4.6,
+          "grid_points_in_top3": 9
+        },
+        {
+          "name": "Bloom Lawn and Lights",
+          "category": "Lawn care service",
+          "rating": 4.9,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 4.6,
+          "grid_points_in_top3": 9
+        }
+      ],
+      "category_share_top3": [
+        {
+          "category": "Landscaper",
+          "share_pct": 71.8
+        },
+        {
+          "category": "Lawn care service",
+          "share_pct": 14.9
+        },
+        {
+          "category": "Landscape designer",
+          "share_pct": 12.8
+        },
+        {
+          "category": "Snow removal service",
+          "share_pct": 0.5
+        }
+      ],
+      "median_rating_top3": 4.8,
+      "median_reviews_top3": null,
+      "review_counts_known_pct": 0.0,
+      "website_listed_top3_pct": 95.4,
+      "scanned_from": "2026-11-21",
+      "scanned_to": "2026-11-21"
+    },
+    {
+      "niche": "marketing agency",
+      "town": "Deerfield Beach",
+      "state": "FL",
+      "grid_points": 61,
+      "distinct_businesses": 38,
+      "distinct_top3_businesses": 7,
+      "top3_spots_held_by_top3_businesses_pct": 74.9,
+      "top_holders": [
+        {
+          "name": "Paradox Media",
+          "category": "Internet marketing service",
+          "rating": 5.0,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 30.1,
+          "grid_points_in_top3": 55
+        },
+        {
+          "name": "Drabik Consulting",
+          "category": "Internet marketing service",
+          "rating": 5.0,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 29.0,
+          "grid_points_in_top3": 53
+        },
+        {
+          "name": "Unified Marketing",
+          "category": "Marketing agency",
+          "rating": 5.0,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 15.8,
+          "grid_points_in_top3": 29
+        },
+        {
+          "name": "Sunfield Digital Marketing",
+          "category": "Marketing agency",
+          "rating": 5.0,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 15.3,
+          "grid_points_in_top3": 28
+        },
+        {
+          "name": "SEO James",
+          "category": "Internet marketing service",
+          "rating": 4.9,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 4.9,
+          "grid_points_in_top3": 9
+        }
+      ],
+      "category_share_top3": [
+        {
+          "category": "Internet marketing service",
+          "share_pct": 65.0
+        },
+        {
+          "category": "Marketing agency",
+          "share_pct": 35.0
+        }
+      ],
+      "median_rating_top3": 5.0,
+      "median_reviews_top3": null,
+      "review_counts_known_pct": 0.0,
+      "website_listed_top3_pct": 100.0,
+      "scanned_from": "2026-11-21",
+      "scanned_to": "2026-11-21"
+    },
+    {
+      "niche": "painter",
+      "town": "Reading",
+      "state": "PA",
+      "grid_points": 70,
+      "distinct_businesses": 164,
+      "distinct_top3_businesses": 25,
+      "top3_spots_held_by_top3_businesses_pct": 53.8,
+      "top_holders": [
+        {
+          "name": "Yayos Painting",
+          "category": "Painter",
+          "rating": 4.8,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 20.5,
+          "grid_points_in_top3": 43
+        },
+        {
+          "name": "Perfect Touch Painting",
+          "category": "Painter",
+          "rating": 5.0,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 18.1,
+          "grid_points_in_top3": 38
+        },
+        {
+          "name": "A Plus Painting Contractor LLC",
+          "category": "Painter",
+          "rating": 5.0,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 15.2,
+          "grid_points_in_top3": 32
+        },
+        {
+          "name": "CertaPro Painters of Reading, PA",
+          "category": "Painter",
+          "rating": 4.8,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 10.0,
+          "grid_points_in_top3": 21
+        },
+        {
+          "name": "Fresh Coat Painters of East Reading",
+          "category": "Painter",
+          "rating": 4.9,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 9.0,
+          "grid_points_in_top3": 19
+        }
+      ],
+      "category_share_top3": [
+        {
+          "category": "Painter",
+          "share_pct": 88.1
+        },
+        {
+          "category": "Painting",
+          "share_pct": 4.3
+        },
+        {
+          "category": "Contractor",
+          "share_pct": 2.9
+        },
+        {
+          "category": "Painting studio",
+          "share_pct": 1.4
+        },
+        {
+          "category": "General contractor",
+          "share_pct": 1.4
+        }
+      ],
+      "median_rating_top3": 5.0,
+      "median_reviews_top3": null,
+      "review_counts_known_pct": 0.0,
+      "website_listed_top3_pct": 94.3,
+      "scanned_from": "2026-11-23",
+      "scanned_to": "2026-11-23"
+    },
+    {
+      "niche": "painter",
+      "town": "Sacramento",
+      "state": "CA",
+      "grid_points": 61,
+      "distinct_businesses": 62,
+      "distinct_top3_businesses": 21,
+      "top3_spots_held_by_top3_businesses_pct": 35.9,
+      "top_holders": [
+        {
+          "name": "A Plus Painting Contractor LLC",
+          "category": "Paintings store",
+          "rating": 5.0,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 13.8,
+          "grid_points_in_top3": 23
+        },
+        {
+          "name": "Sacramento House Painting",
+          "category": "Painter",
+          "rating": 5.0,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 13.2,
+          "grid_points_in_top3": 22
+        },
+        {
+          "name": "Home Team Painters",
+          "category": "Painter",
+          "rating": 4.9,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 9.0,
+          "grid_points_in_top3": 15
+        },
+        {
+          "name": "JP Prime Painting",
+          "category": "Painter",
+          "rating": 5.0,
+          "reviews": null,
+          "website": false,
+          "top3_share_pct": 7.2,
+          "grid_points_in_top3": 12
+        },
+        {
+          "name": "House Painting Services in Sacramento",
+          "category": "Painter",
+          "rating": 5.0,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 6.0,
+          "grid_points_in_top3": 10
+        }
+      ],
+      "category_share_top3": [
+        {
+          "category": "Painter",
+          "share_pct": 80.2
+        },
+        {
+          "category": "Paintings store",
+          "share_pct": 13.8
+        },
+        {
+          "category": "Painting",
+          "share_pct": 6.0
+        }
+      ],
+      "median_rating_top3": 5.0,
+      "median_reviews_top3": null,
+      "review_counts_known_pct": 0.0,
+      "website_listed_top3_pct": 88.0,
+      "scanned_from": "2026-11-21",
+      "scanned_to": "2026-11-21"
+    },
+    {
+      "niche": "pool cleaning",
+      "town": "San Antonio",
+      "state": "TX",
+      "grid_points": 61,
+      "distinct_businesses": 139,
+      "distinct_top3_businesses": 38,
+      "top3_spots_held_by_top3_businesses_pct": 30.1,
+      "top_holders": [
+        {
+          "name": "South Texas Pool Tile Cleaning",
+          "category": "Pool cleaning service",
+          "rating": 4.8,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 13.1,
+          "grid_points_in_top3": 24
+        },
+        {
+          "name": "Pool Cleaning for San Antonio",
+          "category": "Cleaning service",
+          "rating": 4.8,
+          "reviews": null,
+          "website": false,
+          "top3_share_pct": 8.7,
+          "grid_points_in_top3": 16
+        },
+        {
+          "name": "Blue Science Pools",
+          "category": "Pool cleaning service",
+          "rating": 5.0,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 8.2,
+          "grid_points_in_top3": 15
+        },
+        {
+          "name": "Poolie",
+          "category": "Pool cleaning service",
+          "rating": 4.8,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 6.0,
+          "grid_points_in_top3": 11
+        },
+        {
+          "name": "Poolie",
+          "category": "Pool cleaning service",
+          "rating": 4.8,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 4.4,
+          "grid_points_in_top3": 8
+        }
+      ],
+      "category_share_top3": [
+        {
+          "category": "Pool cleaning service",
+          "share_pct": 80.3
+        },
+        {
+          "category": "Cleaning service",
+          "share_pct": 8.7
+        },
+        {
+          "category": "Swimming pool repair service",
+          "share_pct": 6.6
+        },
+        {
+          "category": "Swimming pool contractor",
+          "share_pct": 3.8
+        },
+        {
+          "category": "Swimming pool supply store",
+          "share_pct": 0.5
+        }
+      ],
+      "median_rating_top3": 4.8,
+      "median_reviews_top3": null,
+      "review_counts_known_pct": 0.0,
+      "website_listed_top3_pct": 79.8,
+      "scanned_from": "2026-11-22",
+      "scanned_to": "2026-11-22"
+    },
+    {
+      "niche": "realtor",
+      "town": "Cincinnati",
+      "state": "OH",
+      "grid_points": 65,
+      "distinct_businesses": 266,
+      "distinct_top3_businesses": 80,
+      "top3_spots_held_by_top3_businesses_pct": 11.8,
+      "top_holders": [
+        {
+          "name": "Kathy Lakeberg, Cincinnati Real Estate Agent",
+          "category": "Real estate agency",
+          "rating": 5.0,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 4.1,
+          "grid_points_in_top3": 8
+        },
+        {
+          "name": "Fletcher Realty Inc",
+          "category": "Real estate agency",
+          "rating": 5.0,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 4.1,
+          "grid_points_in_top3": 8
+        },
+        {
+          "name": "Cincy Flat Fee, LLC",
+          "category": "Real estate agency",
+          "rating": 4.9,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 3.6,
+          "grid_points_in_top3": 7
+        },
+        {
+          "name": "Jordan Realtors Inc",
+          "category": "Real estate agency",
+          "rating": 4.7,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 3.1,
+          "grid_points_in_top3": 6
+        },
+        {
+          "name": "Galbraith Realtors",
+          "category": "Real estate agency",
+          "rating": 5.0,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 2.6,
+          "grid_points_in_top3": 5
+        }
+      ],
+      "category_share_top3": [
+        {
+          "category": "Real estate agency",
+          "share_pct": 76.4
+        },
+        {
+          "category": "Real estate agent",
+          "share_pct": 21.5
+        },
+        {
+          "category": "Real estate consultant",
+          "share_pct": 1.0
+        },
+        {
+          "category": "Property management company",
+          "share_pct": 0.5
+        },
+        {
+          "category": "Construction company",
+          "share_pct": 0.5
+        }
+      ],
+      "median_rating_top3": 5.0,
+      "median_reviews_top3": null,
+      "review_counts_known_pct": 0.0,
+      "website_listed_top3_pct": 93.8,
+      "scanned_from": "2026-11-21",
+      "scanned_to": "2026-11-21"
+    },
+    {
+      "niche": "website designer",
+      "town": "Clinton Township",
+      "state": "MI",
+      "grid_points": 61,
+      "distinct_businesses": 31,
+      "distinct_top3_businesses": 7,
+      "top3_spots_held_by_top3_businesses_pct": 72.1,
+      "top_holders": [
+        {
+          "name": "Top Leads",
+          "category": "Marketing agency",
+          "rating": 5.0,
+          "reviews": null,
+          "website": false,
+          "top3_share_pct": 31.7,
+          "grid_points_in_top3": 58
+        },
+        {
+          "name": "Dluxe Web Design",
+          "category": "Website designer",
+          "rating": 5.0,
+          "reviews": null,
+          "website": false,
+          "top3_share_pct": 21.3,
+          "grid_points_in_top3": 39
+        },
+        {
+          "name": "Web Design In Detroit",
+          "category": "Website designer",
+          "rating": 5.0,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 19.1,
+          "grid_points_in_top3": 35
+        },
+        {
+          "name": "Green Stream Digital",
+          "category": "Website designer",
+          "rating": 5.0,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 19.1,
+          "grid_points_in_top3": 35
+        },
+        {
+          "name": "Blue Nova Marketing",
+          "category": "Website designer",
+          "rating": 2.3,
+          "reviews": null,
+          "website": true,
+          "top3_share_pct": 6.0,
+          "grid_points_in_top3": 11
+        }
+      ],
+      "category_share_top3": [
+        {
+          "category": "Website designer",
+          "share_pct": 68.3
+        },
+        {
+          "category": "Marketing agency",
+          "share_pct": 31.7
+        }
+      ],
+      "median_rating_top3": 5.0,
+      "median_reviews_top3": null,
+      "review_counts_known_pct": 0.0,
+      "website_listed_top3_pct": 45.9,
+      "scanned_from": "2026-11-21",
+      "scanned_to": "2026-11-21"
+    }
+  ]
+}
