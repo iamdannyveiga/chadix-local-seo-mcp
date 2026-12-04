@@ -22,6 +22,7 @@ describe("manifests", () => {
   it("server.json fields", () => {
     const s = JSON.parse(read("server.json"));
     expect(s.name).toBe("io.github.iamdannyveiga/chadix-local-seo-mcp");
+    expect(s.description.length).toBeLessThanOrEqual(100);
     expect(s.packages[0].identifier).toBe("chadix-mcp");
     expect(s.remotes[0].url).toBe("https://mcp.chadix.ai/mcp");
   });
