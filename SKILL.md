@@ -1,6 +1,6 @@
 ---
 name: chadix-local-seo
-description: Run local SEO and AI visibility audits for local service businesses: Google Maps SOP, ChatGPT/AI search readiness (robots.txt, llms.txt, schema), and a market snapshot. Uses npx chadix-mcp or the Chadix Cloud MCP at https://mcp.chadix.ai/mcp.
+description: Run local SEO and AI visibility audits for local service businesses: Google Maps SOP, ChatGPT/AI search readiness (robots.txt, llms.txt, schema), and a market snapshot. Uses the live Chadix Cloud MCP at https://mcp.chadix.ai/mcp or local stdio via npx -y github:iamdannyveiga/chadix-local-seo-mcp.
 ---
 
 # Chadix Local SEO
@@ -9,16 +9,22 @@ Use this skill when asked to audit or improve a local business's Google Maps ran
 
 ## Setup
 
-Local (no key needed):
+Remote MCP (zero install, free key at https://mcp.chadix.ai):
 
 ```
-npx -y chadix-mcp
+https://mcp.chadix.ai/mcp
 ```
 
-Chadix Cloud (61-pin grid scans, free key at https://mcp.chadix.ai):
+Local stdio (no key needed):
 
 ```
-npx -y chadix-mcp --key chk_free_YOUR_KEY
+npx -y github:iamdannyveiga/chadix-local-seo-mcp
+```
+
+Local stdio with Chadix Cloud bridge (61-pin grid scans, free key at https://mcp.chadix.ai):
+
+```
+npx -y github:iamdannyveiga/chadix-local-seo-mcp --key chk_free_YOUR_KEY
 ```
 
 or connect directly to the remote MCP: `https://mcp.chadix.ai/mcp` with header `Authorization: Bearer chk_free_YOUR_KEY`.

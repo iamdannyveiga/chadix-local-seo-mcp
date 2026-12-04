@@ -11,27 +11,33 @@ This repo, `chadix-mcp`, is the open-source (MIT) MCP server and CLI. It gives a
 
 ## Install in 1 step
 
-### Claude Code
+### Remote MCP (fastest, zero install)
+Connect directly to the hosted Chadix Cloud MCP server (OAuth 2.1 + free API key at https://mcp.chadix.ai):
+- Streamable HTTP endpoint: `https://mcp.chadix.ai/mcp`
+- Claude Code: `claude mcp add --transport http chadix-local-seo https://mcp.chadix.ai/mcp`
+- ChatGPT: Add a custom connector (developer mode) pointing at `https://mcp.chadix.ai/mcp`
+
+### Claude Code (local stdio)
 ```bash
-claude mcp add chadix-local-seo -- npx -y chadix-mcp
+claude mcp add chadix-local-seo -- npx -y github:iamdannyveiga/chadix-local-seo-mcp
 ```
 Or add the plugin marketplace: `/plugin marketplace add iamdannyveiga/chadix-local-seo-mcp`
 
 ### Cursor
 Settings, MCP, add server:
 ```json
-{ "mcpServers": { "chadix-local-seo": { "command": "npx", "args": ["-y", "chadix-mcp"] } } }
+{ "mcpServers": { "chadix-local-seo": { "command": "npx", "args": ["-y", "github:iamdannyveiga/chadix-local-seo-mcp"] } } }
 ```
 
 ### Antigravity
 Add to your MCP config:
 ```json
-{ "mcpServers": { "chadix-local-seo": { "command": "npx", "args": ["-y", "chadix-mcp"] } } }
+{ "mcpServers": { "chadix-local-seo": { "command": "npx", "args": ["-y", "github:iamdannyveiga/chadix-local-seo-mcp"] } } }
 ```
 
 ### OpenClaw
 ```bash
-openclaw mcp set chadix-local-seo '{"command":"npx","args":["-y","chadix-mcp"]}'
+openclaw mcp set chadix-local-seo '{"command":"npx","args":["-y","github:iamdannyveiga/chadix-local-seo-mcp"]}'
 ```
 Or install the skill from [SKILL.md](SKILL.md).
 
@@ -40,22 +46,19 @@ Or install the skill from [SKILL.md](SKILL.md).
 mcp_servers:
   chadix-local-seo:
     command: npx
-    args: ["-y", "chadix-mcp"]
+    args: ["-y", "github:iamdannyveiga/chadix-local-seo-mcp"]
 ```
-
-### ChatGPT
-Add a custom connector (developer mode) pointing at the remote server: `https://mcp.chadix.ai/mcp`
 
 ### Gemini CLI
 ```bash
-gemini mcp add chadix-local-seo npx -y chadix-mcp
+gemini mcp add chadix-local-seo npx -y github:iamdannyveiga/chadix-local-seo-mcp
 ```
 
-### npx
+### npx (run directly from GitHub)
 ```bash
-npx chadix-mcp                          # stdio MCP server
-npx chadix-mcp --key chk_free_YOUR_KEY  # enable the Chadix Cloud bridge
-npx chadix-mcp --help
+npx -y github:iamdannyveiga/chadix-local-seo-mcp                          # stdio MCP server
+npx -y github:iamdannyveiga/chadix-local-seo-mcp --key chk_free_YOUR_KEY  # enable the Chadix Cloud bridge
+npx -y github:iamdannyveiga/chadix-local-seo-mcp --help
 ```
 
 Options: `--key <chk_free_...>` (or env `CHADIX_MCP_KEY`), `--endpoint <url>` (default `https://mcp.chadix.ai/mcp`), `--version`, `--help`.

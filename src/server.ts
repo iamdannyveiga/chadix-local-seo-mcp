@@ -104,7 +104,7 @@ export function createServer(opts: ServerOptions = {}): McpServer {
         inputSchema: freeMapTeardownSchema,
         annotations: { readOnlyHint: false, openWorldHint: true },
       },
-      async () => text({ message: `No Chadix key configured. Get a free key at ${CLOUD_URL}, then run: npx chadix-mcp --key chk_free_... (or set CHADIX_MCP_KEY).` }),
+      async () => text({ message: `No Chadix key configured. Get a free key at ${CLOUD_URL}, then run: npx -y github:iamdannyveiga/chadix-local-seo-mcp --key chk_free_... (or set CHADIX_MCP_KEY).` }),
     );
   }
   return server;

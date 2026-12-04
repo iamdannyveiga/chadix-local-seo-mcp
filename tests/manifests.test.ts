@@ -18,6 +18,21 @@ describe("manifests", () => {
     expect(p.name).toBe("chadix-mcp");
     expect(p.license).toBe("MIT");
     expect(p.bin["chadix-mcp"]).toBe("./dist/cli.js");
+    expect(p.scripts.prepare).toBe("npm run build");
+  });
+  it("install docs and plugin manifests avoid unpublished bare npx chadix-mcp 404", () => {
+    const bareNpx = /npx\s+(?:-y\s+)?chadix-mcp\b|"args"\s*:\s*\[\s*"-y"\s*,\s*"chadix-mcp"\s*\]|args:\s*\[\s*"-y"\s*,\s*"chadix-mcp"\s*\]/;
+    for (const f of [
+      "README.md",
+      "SKILL.md",
+      ".claude-plugin/marketplace.json",
+      ".cursor-plugin/plugin.json",
+      ".grok-plugin/plugin.json",
+      "src/cli.ts",
+      "src/server.ts",
+    ]) {
+      expect(read(f), `${f} still references bare unpublished npx chadix-mcp`).not.toMatch(bareNpx);
+    }
   });
   it("server.json fields", () => {
     const s = JSON.parse(read("server.json"));

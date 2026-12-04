@@ -11,7 +11,7 @@
       "homepage": "https://chadix.ai",
       "license": "MIT",
       "mcpServers": {
-        "chadix-local-seo": { "command": "npx", "args": ["-y", "chadix-mcp"] }
+        "chadix-local-seo": { "command": "npx", "args": ["-y", "github:iamdannyveiga/chadix-local-seo-mcp"] }
       }
     }
   ]

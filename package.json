@@ -22,6 +22,7 @@
   "homepage": "https://chadix.ai",
   "scripts": {
     "build": "tsc",
+    "prepare": "npm run build",
     "start": "node dist/cli.js",
     "test": "vitest run"
   },

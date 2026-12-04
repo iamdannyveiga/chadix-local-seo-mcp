@@ -13,7 +13,7 @@ const HELP = `chadix-mcp ${version}
 Local SEO & AI visibility MCP server by Chadix (https://chadix.ai)
 
 Usage:
-  npx chadix-mcp [options]
+  npx -y github:iamdannyveiga/chadix-local-seo-mcp [options]
 
 Options:
   --key <chk_free_...>   Chadix Cloud key (or env CHADIX_MCP_KEY) to enable the cloud bridge
