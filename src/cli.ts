@@ -5,7 +5,7 @@ import path from "node:path";
 import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js";
 import { createServer } from "./server.js";
 import { DEFAULT_ENDPOINT } from "./tools.js";
-import { DEFAULT_ISSUER, login, whoami } from "./cloud-oauth.js";
+import { DEFAULT_ISSUER, login, readTokenFile, whoami } from "./cloud-oauth.js";
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const version: string = JSON.parse(readFileSync(path.join(here, "..", "package.json"), "utf8")).version;
@@ -58,7 +58,7 @@ function main(): void {
     void subcommand(argv[0], argv.slice(1));
     return;
   }
-  let key = process.env.CHADIX_MCP_KEY || undefined;
+  let key = process.env.CHADIX_MCP_KEY || process.env.CHADIX_CLOUD_TOKEN || readTokenFile()?.access_token || undefined;
   let endpoint = DEFAULT_ENDPOINT;
   for (let i = 0; i < argv.length; i++) {
     const a = argv[i];
