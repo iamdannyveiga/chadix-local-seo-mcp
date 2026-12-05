@@ -63,6 +63,14 @@ npx -y github:iamdannyveiga/chadix-local-seo-mcp --help
 
 Options: `--key <chk_free_...>` (or env `CHADIX_MCP_KEY`), `--endpoint <url>` (default `https://mcp.chadix.ai/mcp`), `--version`, `--help`.
 
+### Optional: Cloud OAuth Proxy login
+The local stdio server needs no login and works offline. If you want to link it to Chadix Cloud, run:
+```bash
+npx -y github:iamdannyveiga/chadix-local-seo-mcp login      # opens a PKCE browser flow (add --issuer <url> to override)
+npx -y github:iamdannyveiga/chadix-local-seo-mcp whoami     # shows proxy status, never the full token
+```
+The token is saved to `~/.config/chadix-mcp/token.json` (file mode 0600). `whoami` also honors env `CHADIX_CLOUD_TOKEN`.
+
 ## Tools
 
 | Tool | What it does |

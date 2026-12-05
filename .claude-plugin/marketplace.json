@@ -1,17 +1,17 @@
 {
   "name": "chadix",
   "owner": { "name": "Chadix", "url": "https://chadix.ai" },
-  "metadata": { "description": "Chadix local SEO and AI visibility tools for Claude Code", "version": "0.1.0" },
+  "metadata": { "description": "Chadix local SEO and AI visibility tools for Claude Code", "version": "0.1.1" },
   "plugins": [
     {
       "name": "chadix-local-seo",
       "source": "./",
       "description": "Local SEO & AI visibility MCP server: Google Maps SOP, AI readiness inspector, market snapshot, Chadix Cloud bridge.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "homepage": "https://chadix.ai",
       "license": "MIT",
       "mcpServers": {
-        "chadix-local-seo": { "command": "npx", "args": ["-y", "github:iamdannyveiga/chadix-local-seo-mcp"] }
+        "chadix-local-seo": { "command": "npx", "args": ["-y", "github:iamdannyveiga/chadix-local-seo-mcp#v0.1.1"] }
       }
     }
   ]

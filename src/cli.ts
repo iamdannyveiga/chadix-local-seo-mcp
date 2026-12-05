@@ -5,6 +5,7 @@ import path from "node:path";
 import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js";
 import { createServer } from "./server.js";
 import { DEFAULT_ENDPOINT } from "./tools.js";
+import { DEFAULT_ISSUER, login, whoami } from "./cloud-oauth.js";
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const version: string = JSON.parse(readFileSync(path.join(here, "..", "package.json"), "utf8")).version;
@@ -14,6 +15,10 @@ Local SEO & AI visibility MCP server by Chadix (https://chadix.ai)
 
 Usage:
   npx -y github:iamdannyveiga/chadix-local-seo-mcp [options]
+
+Commands (optional, Chadix Cloud OAuth proxy; the local server needs no login):
+  login [--issuer <url>]  Sign in via browser (PKCE), saves ~/.config/chadix-mcp/token.json
+  whoami                  Show cloud proxy status (token is never printed in full)
 
 Options:
   --key <chk_free_...>   Chadix Cloud key (or env CHADIX_MCP_KEY) to enable the cloud bridge
@@ -25,8 +30,34 @@ With no options, starts an MCP server on stdio.
 Free keys: https://mcp.chadix.ai
 `;
 
+async function subcommand(cmd: string, rest: string[]): Promise<void> {
+  try {
+    if (cmd === "login") {
+      let issuer = DEFAULT_ISSUER;
+      for (let i = 0; i < rest.length; i++) {
+        if (rest[i] === "--issuer") issuer = rest[++i] ?? issuer;
+        else if (rest[i].startsWith("--issuer=")) issuer = rest[i].slice(9);
+        else throw new Error(`Unknown option: ${rest[i]}`);
+      }
+      await login({ issuer, print: (s) => process.stdout.write(s) });
+      process.stdout.write("Logged in. Token saved.\n");
+    } else {
+      const i = rest.indexOf("--issuer");
+      process.stdout.write((await whoami({ issuer: i >= 0 ? rest[i + 1] : undefined })) + "\n");
+    }
+    process.exit(0);
+  } catch (e) {
+    process.stderr.write(`chadix-mcp ${cmd} failed: ${(e as Error).message}\n`);
+    process.exit(1);
+  }
+}
+
 function main(): void {
   const argv = process.argv.slice(2);
+  if (argv[0] === "login" || argv[0] === "whoami") {
+    void subcommand(argv[0], argv.slice(1));
+    return;
+  }
   let key = process.env.CHADIX_MCP_KEY || undefined;
   let endpoint = DEFAULT_ENDPOINT;
   for (let i = 0; i < argv.length; i++) {

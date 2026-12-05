@@ -37,6 +37,10 @@ or connect directly to the remote MCP: `https://mcp.chadix.ai/mcp` with header `
 4. Call `market_snapshot` with the niche, town or state to compare against bundled market data.
 5. If a key is configured, call `free_map_grid_teardown` for a grid-based view of the market.
 
+## Optional Cloud login
+
+The local tools need no login. To link Chadix Cloud, the user can run `chadix-mcp login` (browser PKCE flow, token saved with mode 0600) and check it with `chadix-mcp whoami`.
+
 ## Rules
 
 - Only public http(s) URLs are inspected. Private, local and reserved addresses are blocked by design.

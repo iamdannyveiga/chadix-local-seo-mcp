@@ -3,13 +3,13 @@
   "name": "io.github.iamdannyveiga/chadix-local-seo-mcp",
   "description": "Google Maps 61-pin grid benchmarks, 4-engine AI visibility playbooks, and local SEO audits.",
   "repository": { "url": "https://github.com/iamdannyveiga/chadix-local-seo-mcp", "source": "github" },
-  "version": "0.1.0",
+  "version": "0.1.1",
   "websiteUrl": "https://chadix.ai",
   "packages": [
     {
       "registryType": "npm",
       "identifier": "chadix-mcp",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "transport": { "type": "stdio" },
       "environmentVariables": [
         { "name": "CHADIX_MCP_KEY", "description": "Optional free Chadix Cloud key (chk_free_...) from https://mcp.chadix.ai", "isRequired": false, "isSecret": true }
