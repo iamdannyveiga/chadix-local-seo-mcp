@@ -101,3 +101,9 @@ npm install && npm run build && npm test
 ## License
 
 MIT, see [LICENSE](LICENSE). Copyright (c) 2026 Chadix.
+
+## Glama MCP Listing
+
+[![Chadix Local SEO MCP server](https://glama.ai/mcp/servers/iamdannyveiga/chadix-local-seo-mcp/badges/score.svg)](https://glama.ai/mcp/servers/iamdannyveiga/chadix-local-seo-mcp)
+
+Browse tools, check the quality score, or test the server online with MCP Inspector at https://glama.ai/mcp/servers/iamdannyveiga/chadix-local-seo-mcp.

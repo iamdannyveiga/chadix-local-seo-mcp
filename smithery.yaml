@@ -1,0 +1,16 @@
+# Smithery configuration file: https://smithery.ai/docs/build/project-config
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      chadixMcpKey:
+        type: string
+        description: Optional free Chadix Cloud API key (chk_free_...) from https://mcp.chadix.ai
+  commandFunction:
+    |-
+    (config) => ({
+      command: 'node',
+      args: ['dist/cli.js'],
+      env: config.chadixMcpKey ? { CHADIX_MCP_KEY: config.chadixMcpKey } : {}
+    })
