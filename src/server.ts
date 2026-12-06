@@ -13,7 +13,7 @@ export interface ServerOptions {
 const text = (v: unknown) => ({ content: [{ type: "text" as const, text: JSON.stringify(v, null, 2) }] });
 
 export function createServer(opts: ServerOptions = {}): McpServer {
-  const server = new McpServer({ name: "chadix-local-seo", version: opts.version ?? "0.1.1" });
+  const server = new McpServer({ name: "chadix-local-seo", version: opts.version ?? "0.2.0" });
 
   server.registerTool(
     "audit_local_seo_checklist",

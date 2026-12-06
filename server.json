@@ -1,15 +1,15 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.iamdannyveiga/chadix-local-seo-mcp",
-  "description": "Google Maps 61-pin grid benchmarks, 4-engine AI visibility playbooks, and local SEO audits.",
+  "description": "Agentic Local SEO & Client-Acquisition MCP: 9 remote tools for GBP prospecting and AI visibility.",
   "repository": { "url": "https://github.com/iamdannyveiga/chadix-local-seo-mcp", "source": "github" },
-  "version": "0.1.1",
+  "version": "0.2.0",
   "websiteUrl": "https://chadix.ai",
   "packages": [
     {
       "registryType": "npm",
       "identifier": "chadix-mcp",
-      "version": "0.1.1",
+      "version": "0.2.0",
       "transport": { "type": "stdio" },
       "environmentVariables": [
         { "name": "CHADIX_MCP_KEY", "description": "Optional free Chadix Cloud key (chk_free_...) from https://mcp.chadix.ai", "isRequired": false, "isSecret": true }

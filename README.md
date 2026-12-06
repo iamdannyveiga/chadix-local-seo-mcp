@@ -1,13 +1,16 @@
-# Chadix Cloud: The 61-Pin AI Visibility & Local SEO Operating System for Agencies
+# Chadix Cloud: Agentic Local SEO & Client-Acquisition Execution Layer for AI Agents
 
-**[Chadix Cloud](https://chadix.ai)** runs 61-pin Google Maps grid scans and AI visibility tracking for agencies and local service businesses. Remote MCP endpoint: **https://mcp.chadix.ai** (free key available).
+**[Chadix Cloud](https://chadix.ai)** gives AI agents the tools to find paying local clients: Google Business Profiles without websites, diagnosed for Google Maps and AI search gaps, with a shareable pitch plan and cold-email-ready outreach. Remote MCP endpoint: **https://mcp.chadix.ai/mcp** (free key available).
 
-| Plan | Price |
-| --- | --- |
-| Founding Agency OS | **$197/mo** |
-| Chadix Local | **$97/mo** |
+## See results first (no login)
 
-This repo, `chadix-mcp`, is the open-source (MIT) MCP server and CLI. It gives any AI agent four free local tools and an optional bridge to Chadix Cloud.
+- Client Finder: https://os.chadix.ai/demo/client-finder
+- Dashboard: https://os.chadix.ai/demo/dashboard
+- Ad and social spy: https://os.chadix.ai/demo/spy
+- Sample `/p/[token]` pitch plan: https://os.chadix.ai/p/demo-61-pin
+- **Founders Waitlist**: https://os.chadix.ai/founders (waitlist open ahead of the Dec 15 launch; no live checkout)
+
+This repo, `chadix-mcp`, is the open-source (MIT) MCP server and CLI. It gives any AI agent free local tools and an optional bridge to Chadix Cloud, plus agentic workflow templates.
 
 ## Install in 1 step
 
@@ -71,7 +74,33 @@ npx -y github:iamdannyveiga/chadix-local-seo-mcp whoami     # shows proxy status
 ```
 The token is saved to `~/.config/chadix-mcp/token.json` (file mode 0600). `whoami` also honors env `CHADIX_CLOUD_TOKEN`.
 
-## Tools
+## Agentic Workflow Templates (n8n, Make, Claude Code)
+
+| Template | Platform |
+| --- | --- |
+| [templates/n8n/gbp-no-website-sniper.json](templates/n8n/gbp-no-website-sniper.json) | n8n workflow: prospect search, AI why-rank, `/p/[token]` pitch link, cold email prep, webhook or Slack notify. Set env `CHADIX_MCP_KEY` and `NOTIFY_WEBHOOK_URL`. |
+| [templates/make/gbp-pitch-blueprint.json](templates/make/gbp-pitch-blueprint.json) | Make.com scenario blueprint with the same loop. |
+| [templates/claude-code/client-sniper-SKILL.md](templates/claude-code/client-sniper-SKILL.md) | Installable skill for Claude Code, Cursor and OpenClaw: the 5-step client-sniper loop. |
+
+## 9 V3 Remote MCP Tools
+
+Live on `https://mcp.chadix.ai/mcp` (free key at https://mcp.chadix.ai):
+
+| Tool | What it does |
+| --- | --- |
+| `audit_local_seo_checklist` | 10-step 2027 Google Maps and AI Visibility SOP for a local service business. |
+| `check_ai_visibility_playbook` | Niche and town AI citation playbook with schema, llms.txt and crawler checklist. |
+| `market_snapshot` | Anonymized panel of 28,538 Google Maps listings across 19 non-medical local service markets. |
+| `free_map_grid_teardown` | Queue a free Google Maps grid teardown for your business, delivered to your key's email. |
+| `prospect_search` | Local GBP prospecting brief: opportunity patterns, target searches, no-website close signals, retainer framing and an outreach hook. |
+| `ai_why_rank` | 5-engine AI visibility breakdown (ChatGPT, Claude, Gemini, Google AI Mode, Perplexity) with JSON-LD and llms.txt fixes. |
+| `competitor_xray` | Competitor X-Ray checklist: GBP categories, service pages, review velocity, tech stack, citations and funnel teardown. |
+| `ad_social_spy` | Meta Ad Library, Google Ads Transparency and organic social audit blueprint with 3 counter-angle hooks. |
+| `push_to_cold_email_prep` | Provider-ready cold email payload, merge variables and a formula-safe CSV row for Instantly, Smartlead, EmailBison or GHL. |
+
+## 4 Local Offline Stdio Tools + Cloud Bridge
+
+Bundled in this MIT package and run locally via `npx -y github:iamdannyveiga/chadix-local-seo-mcp`:
 
 | Tool | What it does |
 | --- | --- |
@@ -81,7 +110,7 @@ The token is saved to `~/.config/chadix-mcp/token.json` (file mode 0600). `whoam
 | `market_snapshot` | Bundled snapshot: 28,538 listings across 263 US towns, 19 non-medical local service markets |
 | `free_map_grid_teardown` | Optional cloud bridge. With `--key chk_free_...` it calls `https://mcp.chadix.ai/mcp`; without a key it explains how to get a free one |
 
-All four local tools are read-only and work offline except the inspector, which fetches the public site you give it.
+The local tools are read-only and work offline except the inspector, which fetches the public site you give it.
 
 ## SSRF security
 

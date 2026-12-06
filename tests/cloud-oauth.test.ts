@@ -50,17 +50,17 @@ describe("cloud oauth helpers", () => {
 
 describe("plugin manifests pin release tag", () => {
   for (const f of [".claude-plugin/marketplace.json", ".cursor-plugin/plugin.json", ".grok-plugin/plugin.json"]) {
-    it(`${f} pins #v0.1.1`, () => {
+    it(`${f} pins #v0.2.0`, () => {
       const t = readFileSync(f, "utf8");
-      expect(t).toContain("github:iamdannyveiga/chadix-local-seo-mcp#v0.1.1");
+      expect(t).toContain("github:iamdannyveiga/chadix-local-seo-mcp#v0.2.0");
       expect(t).not.toMatch(/github:iamdannyveiga\/chadix-local-seo-mcp"/);
       expect(t).not.toMatch(/#main/);
     });
   }
-  it("versions are 0.1.1", () => {
-    expect(JSON.parse(readFileSync("package.json", "utf8")).version).toBe("0.1.1");
+  it("versions are 0.2.0", () => {
+    expect(JSON.parse(readFileSync("package.json", "utf8")).version).toBe("0.2.0");
     const s = JSON.parse(readFileSync("server.json", "utf8"));
-    expect(s.version).toBe("0.1.1");
-    expect(s.packages[0].version).toBe("0.1.1");
+    expect(s.version).toBe("0.2.0");
+    expect(s.packages[0].version).toBe("0.2.0");
   });
 });

@@ -1,7 +1,7 @@
 {
   "name": "chadix-mcp",
-  "version": "0.1.1",
-  "description": "Local SEO & AI visibility MCP server and CLI by Chadix: 2027 Google Maps + AI search SOP, 28,538-listing market snapshot, SSRF-safe AI readiness site inspector, and Chadix Cloud 61-pin bridge.",
+  "version": "0.2.0",
+  "description": "Agentic Local SEO & Client-Acquisition MCP server and CLI by Chadix: Google Maps and AI visibility SOP, market snapshot, SSRF-safe AI readiness inspector, and Chadix Cloud bridge.",
   "license": "MIT",
   "type": "module",
   "bin": {
@@ -11,6 +11,7 @@
   "files": [
     "dist",
     "data",
+    "templates",
     "LICENSE",
     "README.md",
     "SKILL.md"

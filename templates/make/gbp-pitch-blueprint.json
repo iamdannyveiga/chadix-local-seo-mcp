@@ -1,0 +1,183 @@
+{
+  "name": "Chadix GBP Pitch Blueprint",
+  "flow": [
+    {
+      "id": 1,
+      "module": "util:SetMultipleVariables",
+      "version": 1,
+      "parameters": {},
+      "mapper": {
+        "variables": [
+          {
+            "name": "niche",
+            "value": "roofing"
+          },
+          {
+            "name": "city",
+            "value": "Austin, TX"
+          },
+          {
+            "name": "chadix_mcp_key",
+            "value": "PASTE_YOUR_FREE_CHADIX_KEY"
+          },
+          {
+            "name": "notify_webhook_url",
+            "value": "https://example.com/your-webhook"
+          }
+        ]
+      },
+      "metadata": {
+        "designer": {
+          "x": 0,
+          "y": 0
+        }
+      }
+    },
+    {
+      "id": 2,
+      "module": "http:ActionSendData",
+      "version": 3,
+      "parameters": {},
+      "mapper": {
+        "url": "https://mcp.chadix.ai/mcp",
+        "method": "post",
+        "headers": [
+          {
+            "name": "Authorization",
+            "value": "Bearer {{1.chadix_mcp_key}}"
+          },
+          {
+            "name": "Accept",
+            "value": "application/json, text/event-stream"
+          }
+        ],
+        "contentType": "json",
+        "bodyType": "raw",
+        "data": "{\"jsonrpc\":\"2.0\",\"id\":2,\"method\":\"tools/call\",\"params\":{\"name\":\"prospect_search\",\"arguments\":{\"niche\":\"{{1.niche}}\",\"city\":\"{{1.city}}\"}}}",
+        "parseResponse": true
+      },
+      "metadata": {
+        "designer": {
+          "x": 300,
+          "y": 0
+        }
+      }
+    },
+    {
+      "id": 3,
+      "module": "http:ActionSendData",
+      "version": 3,
+      "parameters": {},
+      "mapper": {
+        "url": "https://mcp.chadix.ai/mcp",
+        "method": "post",
+        "headers": [
+          {
+            "name": "Authorization",
+            "value": "Bearer {{1.chadix_mcp_key}}"
+          },
+          {
+            "name": "Accept",
+            "value": "application/json, text/event-stream"
+          }
+        ],
+        "contentType": "json",
+        "bodyType": "raw",
+        "data": "{\"jsonrpc\":\"2.0\",\"id\":3,\"method\":\"tools/call\",\"params\":{\"name\":\"ai_why_rank\",\"arguments\":{\"niche\":\"{{1.niche}}\",\"city\":\"{{1.city}}\"}}}",
+        "parseResponse": true
+      },
+      "metadata": {
+        "designer": {
+          "x": 600,
+          "y": 0
+        }
+      }
+    },
+    {
+      "id": 4,
+      "module": "util:SetVariable2",
+      "version": 1,
+      "parameters": {},
+      "mapper": {
+        "name": "pitch_url",
+        "scope": "roundtrip",
+        "value": "{{ifempty(\"https://os.chadix.ai/p/\" + 2.data.pitch_token; \"https://os.chadix.ai/p/demo-61-pin\")}}"
+      },
+      "metadata": {
+        "designer": {
+          "x": 900,
+          "y": 0
+        }
+      }
+    },
+    {
+      "id": 5,
+      "module": "http:ActionSendData",
+      "version": 3,
+      "parameters": {},
+      "mapper": {
+        "url": "https://mcp.chadix.ai/mcp",
+        "method": "post",
+        "headers": [
+          {
+            "name": "Authorization",
+            "value": "Bearer {{1.chadix_mcp_key}}"
+          },
+          {
+            "name": "Accept",
+            "value": "application/json, text/event-stream"
+          }
+        ],
+        "contentType": "json",
+        "bodyType": "raw",
+        "data": "{\"jsonrpc\":\"2.0\",\"id\":5,\"method\":\"tools/call\",\"params\":{\"name\":\"push_to_cold_email_prep\",\"arguments\":{\"niche\":\"{{1.niche}}\",\"city\":\"{{1.city}}\",\"pitch_url\":\"{{4.pitch_url}}\",\"provider\":\"instantly\"}}}",
+        "parseResponse": true
+      },
+      "metadata": {
+        "designer": {
+          "x": 1200,
+          "y": 0
+        }
+      }
+    },
+    {
+      "id": 6,
+      "module": "http:ActionSendData",
+      "version": 3,
+      "parameters": {},
+      "mapper": {
+        "url": "{{1.notify_webhook_url}}",
+        "method": "post",
+        "contentType": "json",
+        "bodyType": "raw",
+        "data": "{\"prospect_brief\":\"{{2.data}}\",\"ai_why_rank\":\"{{3.data}}\",\"pitch_link\":\"{{4.pitch_url}}\",\"outreach_payload\":\"{{5.data}}\"}",
+        "parseResponse": false
+      },
+      "metadata": {
+        "designer": {
+          "x": 1500,
+          "y": 0
+        }
+      }
+    }
+  ],
+  "metadata": {
+    "instant": false,
+    "version": 1,
+    "scenario": {
+      "roundtrips": 1,
+      "maxErrors": 3,
+      "autoCommit": true,
+      "autoCommitTriggerLast": true,
+      "sequential": false,
+      "confidential": false,
+      "dataloss": false,
+      "dlq": false,
+      "freshVariables": false
+    },
+    "designer": {
+      "orphans": []
+    },
+    "zone": "us1.make.com"
+  }
+}

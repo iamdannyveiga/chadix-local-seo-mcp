@@ -1,0 +1,317 @@
+{
+  "name": "Chadix GBP No-Website Sniper",
+  "nodes": [
+    {
+      "parameters": {},
+      "name": "Manual Trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "a0",
+              "name": "niche",
+              "value": "roofing",
+              "type": "string"
+            },
+            {
+              "id": "a1",
+              "name": "city",
+              "value": "Austin, TX",
+              "type": "string"
+            },
+            {
+              "id": "a2",
+              "name": "pitch_demo_url",
+              "value": "https://os.chadix.ai/p/demo-61-pin",
+              "type": "string"
+            },
+            {
+              "id": "a3",
+              "name": "client_finder_demo",
+              "value": "https://os.chadix.ai/demo/client-finder",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "name": "Set Target Market",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        220,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://mcp.chadix.ai/mcp",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "=Bearer {{$env.CHADIX_MCP_KEY}}"
+            },
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "name": "Accept",
+              "value": "application/json, text/event-stream"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ jsonrpc: '2.0', id: 1, method: 'tools/call', params: { name: 'prospect_search', arguments: { niche: $json.niche, city: $json.city } } }) }}",
+        "options": {}
+      },
+      "name": "Chadix MCP: Prospect Search",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        440,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://mcp.chadix.ai/mcp",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "=Bearer {{$env.CHADIX_MCP_KEY}}"
+            },
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "name": "Accept",
+              "value": "application/json, text/event-stream"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ jsonrpc: '2.0', id: 2, method: 'tools/call', params: { name: 'ai_why_rank', arguments: { niche: $('Set Target Market').item.json.niche, city: $('Set Target Market').item.json.city } } }) }}",
+        "options": {}
+      },
+      "name": "Chadix MCP: AI Why Rank",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        660,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "a0",
+              "name": "pitch_url",
+              "value": "=https://os.chadix.ai/p/{{$json.pitch_token || 'demo-61-pin'}}",
+              "type": "string"
+            },
+            {
+              "id": "a1",
+              "name": "niche",
+              "value": "={{ $('Set Target Market').item.json.niche }}",
+              "type": "string"
+            },
+            {
+              "id": "a2",
+              "name": "city",
+              "value": "={{ $('Set Target Market').item.json.city }}",
+              "type": "string"
+            },
+            {
+              "id": "a3",
+              "name": "prospect_brief",
+              "value": "={{ JSON.stringify($('Chadix MCP: Prospect Search').item.json) }}",
+              "type": "string"
+            },
+            {
+              "id": "a4",
+              "name": "ai_why_rank_summary",
+              "value": "={{ JSON.stringify($('Chadix MCP: AI Why Rank').item.json) }}",
+              "type": "string"
+            },
+            {
+              "id": "a5",
+              "name": "client_finder_demo",
+              "value": "={{ $('Set Target Market').item.json.client_finder_demo }}",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "name": "Build Pitch Plan Link",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        880,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://mcp.chadix.ai/mcp",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "=Bearer {{$env.CHADIX_MCP_KEY}}"
+            },
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "name": "Accept",
+              "value": "application/json, text/event-stream"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ jsonrpc: '2.0', id: 3, method: 'tools/call', params: { name: 'push_to_cold_email_prep', arguments: { niche: $json.niche, city: $json.city, pitch_url: $json.pitch_url, provider: 'instantly' } } }) }}",
+        "options": {}
+      },
+      "name": "Chadix MCP: Cold Email Prep",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1100,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{$env.NOTIFY_WEBHOOK_URL}}",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "name": "Accept",
+              "value": "application/json, text/event-stream"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ text: 'New GBP no-website prospect brief for ' + $('Build Pitch Plan Link').item.json.niche + ' in ' + $('Build Pitch Plan Link').item.json.city, prospect_brief: $('Build Pitch Plan Link').item.json.prospect_brief, pitch_url: $('Build Pitch Plan Link').item.json.pitch_url, cold_email_payload: $json }) }}",
+        "options": {}
+      },
+      "name": "Notify Webhook / Slack",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1320,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "Manual Trigger": {
+      "main": [
+        [
+          {
+            "node": "Set Target Market",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set Target Market": {
+      "main": [
+        [
+          {
+            "node": "Chadix MCP: Prospect Search",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Chadix MCP: Prospect Search": {
+      "main": [
+        [
+          {
+            "node": "Chadix MCP: AI Why Rank",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Chadix MCP: AI Why Rank": {
+      "main": [
+        [
+          {
+            "node": "Build Pitch Plan Link",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Build Pitch Plan Link": {
+      "main": [
+        [
+          {
+            "node": "Chadix MCP: Cold Email Prep",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Chadix MCP: Cold Email Prep": {
+      "main": [
+        [
+          {
+            "node": "Notify Webhook / Slack",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {},
+  "meta": {
+    "templateCredsSetupCompleted": false,
+    "instanceId": "chadix-template",
+    "description": "Set CHADIX_MCP_KEY and NOTIFY_WEBHOOK_URL as n8n environment variables. Get a free key at https://mcp.chadix.ai. Demo: https://os.chadix.ai/demo/client-finder"
+  }
+}

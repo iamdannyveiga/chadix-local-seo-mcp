@@ -19,7 +19,7 @@ describe("cli", () => {
   });
   it("--version prints version", () => {
     const r = spawnSync("node", [CLI, "-v"], { encoding: "utf8" });
-    expect(r.stdout.trim()).toBe("0.1.1");
+    expect(r.stdout.trim()).toBe("0.2.0");
   });
 });
 
